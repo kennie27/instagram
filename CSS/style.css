@@ -35,7 +35,7 @@ body{
 .big button{
     height: 8%;
     width: 80%;
-    background-color: blue;
+    background-color: aqua;
     border: none;
     border-radius: 10px;
     color: white;
@@ -51,7 +51,7 @@ body{
 }
 
 .big p{
-    color: blue;
+    color: aqua;
 }
 
 .big h3{
